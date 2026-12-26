@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://amirmff.github.io/"><img src="https://img.shields.io/badge/Website-amirmff.github.io-A78BFA?style=flat-square&logo=googlechrome&logoColor=white" alt="Personal website"></a>
   &nbsp;
-  <a href="https://t.me/marzneshins"><img src="https://img.shields.io/badge/Telegram-@marzneshins-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://t.me/amirmff"><img src="https://img.shields.io/badge/Telegram-@amirmff-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
   &nbsp;
   <a href="https://github.com/amirmff?tab=repositories"><img src="https://img.shields.io/badge/GitHub-@amirmff-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories"></a>
 </p>
@@ -40,7 +40,7 @@ Aelivrya is a native Rust + egui desktop app that takes a single VPN connection 
 
 A Bash + Python TUI suite for running several Marznode nodes against a Marzneshin panel — one-command install, automatic registration, built-in diagnostics, and a `marz-node` shortcut for day-to-day management.
 
-[Repository](https://github.com/amirmff/Marznode-Installer) · `Bash` · `Python` · `Docker` · `MIT`
+[Repository](https://github.com/amirmff/Marznode-Installer) · [Community](https://t.me/marzneshins) · `Bash` · `Python` · `Docker` · `MIT`
 
 ## Toolbox
 
@@ -58,10 +58,10 @@ A Bash + Python TUI suite for running several Marznode nodes against a Marzneshi
 
 - Currently building **Aelivrya 2.x** and improving **Marznode Installer**
 - Into **VPN protocols**, Windows networking, TUN/TAP, WireGuard / OpenVPN / Xray, automation and Telegram bots
-- Based in **Tabriz, Iran** (UTC+3:30) — open to interesting work, say hi on [Telegram](https://t.me/marzneshins)
+- Based in **Tabriz, Iran** (UTC+3:30) — open to interesting work, say hi on [Telegram](https://t.me/amirmff)
 
 ## Connect
 
-[Website](https://amirmff.github.io/) · [Aelivrya](https://amirmff.github.io/Aelivrya/) · [Marznode Installer](https://github.com/amirmff/Marznode-Installer) · [Telegram](https://t.me/marzneshins)
+[Website](https://amirmff.github.io/) · [Aelivrya](https://amirmff.github.io/Aelivrya/) · [Marznode Installer](https://github.com/amirmff/Marznode-Installer) · [Telegram](https://t.me/amirmff)
 
 <div align="center"><sub>Thanks for stopping by.</sub></div>
