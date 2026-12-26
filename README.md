@@ -14,7 +14,7 @@
 
 ## Hey, I'm Amir 👋
 
-Network & systems developer from **Tabriz, Iran**. I build tools for VPN infrastructure, Windows networking and automation — mostly in **Rust**, **Python** and **C++**. I care about native performance, honest status reporting, and software that just works.
+Network & systems developer. I build tools for VPN infrastructure, Windows networking and automation — mostly in **Rust**, **Python** and **C++**. I care about native performance, honest status reporting, and software that just works.
 
 ## What I'm building
 
@@ -58,7 +58,7 @@ A Bash + Python TUI suite for running several Marznode nodes against a Marzneshi
 
 - Currently building **Aelivrya 2.x** and improving **Marznode Installer**
 - Into **VPN protocols**, Windows networking, TUN/TAP, WireGuard / OpenVPN / Xray, automation and Telegram bots
-- Based in **Tabriz, Iran** (UTC+3:30) — open to interesting work, say hi on [Telegram](https://t.me/amirmff)
+- Open to interesting work and collaboration — say hi on [Telegram](https://t.me/amirmff)
 
 ## Connect
 
